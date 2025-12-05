@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Empresa</title>
+
+    <!-- ENLACE AL CSS -->
+    <link rel="stylesheet" href="estilo.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- Clase especial para aplicar el fondo -->
+<body class="pagina-contacto">
+
+<header>
+    <nav class="navbar">
+        <img class="logo" src="https://static.vecteezy.com/system/resources/thumbnails/047/656/219/small/abstract-logo-design-for-any-corporate-brand-business-company-vector.jpg" alt="Logo">
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+        <ul class="menu">
+            <li><a href="index.html"><i class="fa fa-home"></i> INICIO</a></li>
+            <li><a href="nosotros.html"><i class="fa fa-users"></i> NOSOTROS</a></li>
+            <li><a href="servicios.html"><i class="fa fa-briefcase"></i> SERVICIOS</a></li>
+            <li><a href="portafolio.html"><i class="fa fa-folder"></i> PORTAFOLIO</a></li>
+            <li><a href="contacto.html"><i class="fa fa-phone"></i> CONTACTO</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contenido">
+    <h1>Contáctanos</h1>
+    <p>
+        Si deseas una cotización, tienes dudas o quieres recibir más información,
+        completa el siguiente formulario y nos comunicaremos contigo lo antes posible.
+    </p>
+
+    <form class="form-contacto">
+        <label for="nombre"><i class="fa fa-user"></i> Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="email"><i class="fa fa-envelope"></i> Correo electrónico</label>
+        <input type="email" id="email" placeholder="Tu correo" required>
+
+        <label for="telefono"><i class="fa fa-phone"></i> Teléfono</label>
+        <input type="text" id="telefono" placeholder="Número de contacto">
+
+        <label for="mensaje"><i class="fa fa-comment"></i> Mensaje</label>
+        <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit" class="btn">Enviar Mensaje</button>
+    </form>
+
+    <img class="img-seccion"
+        src="https://i.pinimg.com/1200x/02/52/a0/0252a0f0f88f2ba64d26d793448b7341.jpg"
+        alt="Contacto">
+</section>
+
+</body>
+</html>

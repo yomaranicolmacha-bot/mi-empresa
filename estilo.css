@@ -1,0 +1,214 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===========================
+   NAVBAR / MENÚ
+=========================== */
+.navbar {
+    background: #f4a31c;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    width: 60px;
+    margin-right: 20px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-left: auto;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: white;
+}
+
+/* ICONO HAMBURGUESA */
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    font-size: 28px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* ===========================
+   MENÚ RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+
+    .menu {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: rgba(0,0,0,0.8);
+        width: 70%;
+        height: 100vh;
+        flex-direction: column;
+        padding-top: 30px;
+        display: none;
+    }
+
+    .menu li a {
+        color: white;
+        font-size: 22px;
+        padding: 15px;
+        display: block;
+    }
+
+    #menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+    .menu-icon {
+        display: block;
+        margin-left: auto;
+        color: white;
+    }
+}
+
+/* ===========================
+   PÁGINA PRINCIPAL (HERO)
+=========================== */
+.hero {
+    height: 90vh;
+    background: url('https://i.pinimg.com/1200x/44/09/f3/4409f36659f44eb7bca9acc5c46ffb9e.jpg')
+    no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.btn {
+    background: white;
+    color: black;
+    padding: 15px 25px;
+    display: inline-block;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+}
+
+/* ===========================
+   FONDOS POR PÁGINA
+=========================== */
+body.pagina-nosotros {
+    background: #f7e6c4;
+    background-attachment: fixed;
+}
+
+body.pagina-servicios {
+    background: #d6e6f2;
+    background-attachment: fixed;
+}
+
+body.pagina-portafolio {
+    background: #ececec;
+    background-attachment: fixed;
+}
+
+body.pagina-contacto {
+    background: #d8f3dc;
+    background-attachment: fixed;
+}
+
+/* ===========================
+   TARJETAS DE CONTENIDO
+=========================== */
+.contenido {
+    background: rgba(255,255,255,0.9);
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px #0004;
+}
+
+.img-seccion {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* ===========================
+   FORMULARIO DE CONTACTO
+=========================== */
+.form-contacto label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.form-contacto textarea {
+    resize: vertical;
+}
+
+.form-contacto button {
+    background: #f4a31c;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.form-contacto button:hover {
+    background: black;
+    color: white;
+}
+
+/* ===========================
+   LISTAS EN SERVICIOS / PORTAFOLIO
+=========================== */
+.lista li {
+    font-size: 20px;
+    margin: 8px 0;
+}
